@@ -1,0 +1,144 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "welcome": "Welcome to Expo Router!",
+    "uk": "Ukrainian",
+    "en": "English",
+    "language": "Language",
+    "name": "Name",
+    "placeholderName": "Enter your name",
+    "email": "Email",
+    "placeholderEmail": "Enter your email",
+    "password": "Password",
+    "placeholderPassword": "Enter your password",
+    "confirmPassword": "Confirm password",
+    "placeholderConfirmPassword": "Confirm your password",
+    "agree": "I agree to the terms and conditions",
+    "nameRequired": "Name is required",
+    "nameInvalid": "Name must be 2-45 characters, Latin letters and spaces only",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email",
+    "passwordRequired": "Password is required",
+    "passwordInvalid": "Password must be 6-255 characters, Latin letters and digits only",
+    "passwordContainsName": "Password must not contain your name",
+    "confirmPasswordRequired": "Please confirm your password",
+    "confirmPasswordMismatch": "Passwords do not match",
+    "agreeRequired": "You must agree to the terms and conditions"
+  },
+  "login": {
+    "login": "Login",
+    "title": "Login to your account",
+    "email": "Email",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Login",
+    "text": "If you don't have an account",
+    "signupButton": "Signup"
+  },
+  "signup": {
+    "signup": "Signup",
+    "title": "Create an account",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "signupButton": "Signup",
+    "text": "If you already have an account",
+    "loginButton": "Login"
+  },
+  "logout": {
+    "logout": "Logout"
+  },
+  "profile": {
+    "editProfile": "Edit Profile",
+    "save": "Save",
+    "noName": "No name",
+    "logoutConfirm": "Confirm Logout",
+    "logoutMessage": "Are you sure you want to logout?",
+    "error": "Error",
+    "fillAllFields": "Please fill all fields",
+    "updateFailed": "Failed to update profile",
+    "uploadFailed": "Failed to upload photo",
+    "permissionDenied": "Gallery access denied"
+  },
+  "modal": {
+    "title": "This is a modal",
+    "text": "hello"
+  },
+  "tabs": {
+    "home": "Home",
+    "search": "Products",
+    "favorites": "Favorites",
+    "settings": "Settings",
+    "categories": "Categories"
+  },
+  "categories": {
+    "all": "All categories",
+    "title": "Categories",
+    "error": "Loading error"
+  },
+  "products": {
+    "title": "Products",
+    "error": "Loading error",
+    "sort": {
+      "newest": "Newest",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low",
+      "title": "Title A–Z"
+    },
+    "empty": "No products in this category yet.",
+    "priceWithCurrency": "{{price}} ₴"
+  },
+  "productDetail": {
+    "title": "Product Details",
+    "error": "Loading error",
+    "notFound": "Product not found",
+    "addToCart": "Add to Cart",
+    "addedToCart": "Product added to cart",
+    "favoriteAdded": "Product added to favorites"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "Your favorite items will appear here."
+  },
+  "home": {
+    "latestProducts": "Latest products"
+  },
+  "explore": {
+    "title": "Explore",
+    "intro": "This app includes example code to help you get started.",
+    "learnMore": "Learn more",
+    "sections": {
+      "fileRouting": {
+        "title": "File-based routing",
+        "twoScreens": "This app has two screens:",
+        "layoutPrefix": "The layout file in",
+        "layoutSuffix": "sets up the tab navigator."
+      },
+      "platformSupport": {
+        "title": "Android, iOS, and web support",
+        "text": "You can open this project on Android, iOS, and the web. To open the web version, press"
+      },
+      "images": {
+        "title": "Images",
+        "prefix": "For static images, you can use the",
+        "and": "and",
+        "suffix": "suffixes to provide files for different screen densities"
+      },
+      "theme": {
+        "title": "Light and dark mode components",
+        "textPrefix": "This template has light and dark mode support. The",
+        "textSuffix": "hook lets you inspect what the user's current color scheme is, and so you can adjust UI colors accordingly."
+      },
+      "animations": {
+        "title": "Animations",
+        "textPrefix": "This template includes an example of an animated component. The",
+        "textMid": "component uses the powerful",
+        "textSuffix": "library to create a waving hand animation.",
+        "iosPrefix": "The",
+        "iosSuffix": "component provides a parallax effect for the header image."
+      }
+    }
+  }
+}
